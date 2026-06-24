@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Push-Up Form Labeling Tool</title>
+  <link rel="stylesheet" href="/static/app.css" />
+</head>
+<body>
+  <header id="topbar">
+    <div class="brand">Push-Up Form Labeling <span class="blind-badge">BLIND</span></div>
+    <div id="progress">– / –</div>
+    <div class="topnav">
+      <button id="btnPrev" title="Prev clip (p)">‹ Prev</button>
+      <button id="btnNext" title="Next clip (n)">Next ›</button>
+      <button id="btnNextUnlabeled" title="Jump to next unverified">Next unlabeled »</button>
+      <button id="btnRescan" title="Pick up newly added videos">⟳ Rescan</button>
+      <button id="btnExport" title="Open export JSON">Export</button>
+      <button id="btnHelp" title="Shortcuts (?)">?</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- LEFT: clip list -->
+    <aside id="cliplist">
+      <div class="panel-title">Clips</div>
+      <ul id="clipItems"></ul>
+    </aside>
+
+    <!-- CENTER: player -->
+    <section id="player">
+      <div id="clipLabel" class="clip-name">–</div>
+      <video id="video" preload="auto" playsinline></video>
+      <div id="scrub">
+        <div id="repMarkers"></div>
+        <input id="seek" type="range" min="0" max="1000" value="0" step="1" />
+      </div>
+      <div id="controls">
+        <button id="btnPlay" title="Play/Pause (space)">▶</button>
+        <button data-step="-1" class="frame" title="Frame back (←)">⟨ frame</button>
+        <button data-step="1" class="frame" title="Frame fwd (→)">frame ⟩</button>
+        <span class="sep"></span>
+        <label>Speed:
+          <select id="speed">
+            <option value="0.25">0.25×</option>
+            <option value="0.5">0.5×</option>
+            <option value="1" selected>1×</option>
+          </select>
+        </label>
+        <button id="btnLoopRep" class="toggle" title="Loop current rep (l)">Loop rep ⟳</button>
+        <span id="timecode" class="timecode">0.00 / 0.00</span>
+      </div>
+    </section>
+
+    <!-- RIGHT: labeling -->
+    <section id="labelpanel">
+      <!-- per-rep -->
+      <div class="panel-block">
+        <div class="panel-title row">
+          <span>Reps</span>
+          <span class="muted" id="repSource"></span>
+          <span class="grow"></span>
+          <button id="btnAddRep" class="small">+ rep</button>
+        </div>
+        <div id="repTabs"></div>
+        <div id="repEditor" class="rep-editor hidden"></div>
+      </div>
+
+      <!-- clip-level -->
+      <div class="panel-block">
+        <div class="panel-title">Overall (clip)</div>
+        <div class="field">
+          <label>Form band</label>
+          <div id="clipBand" class="band-row" data-target="clip"></div>
+        </div>
+        <div class="meta-grid">
+          <label>Camera view <select id="m_camera_view"></select></label>
+          <label>Clothing fit <select id="m_clothing_fit"></select></label>
+          <label>Variant <select id="m_variant"></select></label>
+          <label>Lifter id <input id="m_lifter_id" type="text" placeholder="lifter_07" /></label>
+          <label>True reps <input id="m_true_reps" type="number" min="0" /></label>
+          <label class="chk"><input id="m_scoreable" type="checkbox" checked /> Scoreable</label>
+        </div>
+        <div class="field">
+          <label>Clip note</label>
+          <textarea id="clipNote" rows="2" placeholder="optional"></textarea>
+        </div>
+        <div class="verify-row">
+          <span id="saveState" class="muted">saved</span>
+          <span class="grow"></span>
+          <button id="btnVerify" class="primary" title="Mark verified (v)">Mark verified ✓</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="help" class="hidden">
+    <div class="help-card">
+      <h3>Keyboard shortcuts</h3>
+      <ul>
+        <li><b>space</b> play / pause</li>
+        <li><b>← / →</b> frame step</li>
+        <li><b>1–5</b> set focused grade (active rep, else clip)</li>
+        <li><b>j / k</b> next / prev rep</li>
+        <li><b>l</b> loop current rep</li>
+        <li><b>[ / ]</b> nudge active rep start / end to playhead</li>
+        <li><b>n / p</b> next / prev clip</li>
+        <li><b>v</b> mark verified</li>
+        <li><b>?</b> toggle this help</li>
+      </ul>
+      <p class="muted">Blind tool: no analyzer score/fault/overlay is shown. Auto rep
+        boundaries are starting guesses — adjust them.</p>
+      <button id="btnHelpClose">Close</button>
+    </div>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

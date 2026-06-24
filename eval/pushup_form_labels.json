@@ -1,0 +1,1321 @@
+[
+  {
+    "clip_id": "1",
+    "video": "1.mp4",
+    "exercise": "pushup",
+    "scoreable": true,
+    "camera_view": "side",
+    "clothing_fit": "baggy",
+    "lifter_id": "",
+    "variant": "standard",
+    "true_reps": 1,
+    "form_band": 1,
+    "faults_present": [
+      "head_drops",
+      "hip_sag",
+      "rests_on_floor",
+      "too_fast",
+      "worming"
+    ],
+    "clip_faults": [
+      {
+        "id": "head_drops"
+      }
+    ],
+    "reps": [
+      {
+        "rep_index": 1,
+        "start_t": 0.0,
+        "end_t": 9.657,
+        "form_band": 1,
+        "faults": [
+          {
+            "id": "hip_sag",
+            "severity": "mild",
+            "line_onset": "under_load_only"
+          },
+          {
+            "id": "worming",
+            "severity": "severe"
+          },
+          {
+            "id": "head_drops"
+          },
+          {
+            "id": "too_fast"
+          },
+          {
+            "id": "rests_on_floor",
+            "severity": "mild"
+          }
+        ],
+        "note": ""
+      }
+    ],
+    "label_status": "verified",
+    "note": "",
+    "_source_folder": ""
+  },
+  {
+    "clip_id": "10",
+    "video": "10.mp4",
+    "exercise": "pushup",
+    "scoreable": true,
+    "camera_view": "side",
+    "clothing_fit": "baggy",
+    "lifter_id": "",
+    "variant": "standard",
+    "true_reps": 0,
+    "form_band": 3,
+    "faults_present": [
+      "elbow_flare",
+      "hands_too_wide",
+      "head_drops"
+    ],
+    "clip_faults": [],
+    "reps": [
+      {
+        "rep_index": 1,
+        "start_t": 0.0,
+        "end_t": 4.206,
+        "form_band": 3,
+        "faults": [
+          {
+            "id": "elbow_flare",
+            "severity": "severe"
+          },
+          {
+            "id": "head_drops"
+          },
+          {
+            "id": "hands_too_wide"
+          }
+        ],
+        "note": ""
+      }
+    ],
+    "label_status": "verified",
+    "note": "",
+    "_source_folder": ""
+  },
+  {
+    "clip_id": "11",
+    "video": "11.mp4",
+    "exercise": "pushup",
+    "scoreable": true,
+    "camera_view": "side",
+    "clothing_fit": "baggy",
+    "lifter_id": "",
+    "variant": "standard",
+    "true_reps": 0,
+    "form_band": 2,
+    "faults_present": [
+      "elbow_flare",
+      "hip_sag",
+      "worming"
+    ],
+    "clip_faults": [],
+    "reps": [
+      {
+        "rep_index": 1,
+        "start_t": 0.0,
+        "end_t": 2.77,
+        "form_band": 2,
+        "faults": [
+          {
+            "id": "hip_sag",
+            "severity": "mild",
+            "line_onset": "under_load_only"
+          },
+          {
+            "id": "worming",
+            "severity": "mild"
+          },
+          {
+            "id": "elbow_flare",
+            "severity": "mild"
+          }
+        ],
+        "note": ""
+      }
+    ],
+    "label_status": "verified",
+    "note": "",
+    "_source_folder": ""
+  },
+  {
+    "clip_id": "12",
+    "video": "12.mp4",
+    "exercise": "pushup",
+    "scoreable": true,
+    "camera_view": "side",
+    "clothing_fit": "normal",
+    "lifter_id": "",
+    "variant": "standard",
+    "true_reps": 0,
+    "form_band": 1,
+    "faults_present": [
+      "hands_too_wide",
+      "head_drops",
+      "knees_down",
+      "not_rigid_core",
+      "worming"
+    ],
+    "clip_faults": [],
+    "reps": [
+      {
+        "rep_index": 1,
+        "start_t": 0.0,
+        "end_t": 4.037,
+        "form_band": 1,
+        "faults": [
+          {
+            "id": "not_rigid_core"
+          },
+          {
+            "id": "knees_down",
+            "knee_action": "pulled_back_up"
+          },
+          {
+            "id": "head_drops"
+          },
+          {
+            "id": "hands_too_wide"
+          },
+          {
+            "id": "worming",
+            "severity": "mild"
+          }
+        ],
+        "note": ""
+      }
+    ],
+    "label_status": "verified",
+    "note": "",
+    "_source_folder": ""
+  },
+  {
+    "clip_id": "13",
+    "video": "13.mp4",
+    "exercise": "pushup",
+    "scoreable": true,
+    "camera_view": "side",
+    "clothing_fit": "normal",
+    "lifter_id": "",
+    "variant": "standard",
+    "true_reps": 0,
+    "form_band": 1,
+    "faults_present": [
+      "hands_too_wide",
+      "hip_sag",
+      "knees_down",
+      "not_rigid_core",
+      "rests_on_floor",
+      "worming"
+    ],
+    "clip_faults": [],
+    "reps": [
+      {
+        "rep_index": 1,
+        "start_t": 0.0,
+        "end_t": 4.037,
+        "form_band": 1,
+        "faults": [
+          {
+            "id": "hip_sag",
+            "severity": "severe",
+            "line_onset": "under_load_only"
+          },
+          {
+            "id": "worming",
+            "severity": "mild"
+          },
+          {
+            "id": "not_rigid_core"
+          },
+          {
+            "id": "rests_on_floor",
+            "severity": "severe"
+          },
+          {
+            "id": "hands_too_wide"
+          },
+          {
+            "id": "knees_down",
+            "knee_action": "pulled_back_up"
+          }
+        ],
+        "note": ""
+      }
+    ],
+    "label_status": "verified",
+    "note": "",
+    "_source_folder": ""
+  },
+  {
+    "clip_id": "15",
+    "video": "15.mp4",
+    "exercise": "pushup",
+    "scoreable": true,
+    "camera_view": "side",
+    "clothing_fit": "baggy",
+    "lifter_id": "",
+    "variant": "standard",
+    "true_reps": 0,
+    "form_band": 1,
+    "faults_present": [
+      "flared_scapula",
+      "hip_sag",
+      "knees_down",
+      "worming"
+    ],
+    "clip_faults": [],
+    "reps": [
+      {
+        "rep_index": 1,
+        "start_t": 0.0,
+        "end_t": 3.344,
+        "form_band": 1,
+        "faults": [
+          {
+            "id": "hip_sag",
+            "severity": "severe",
+            "line_onset": "under_load_only"
+          },
+          {
+            "id": "worming",
+            "severity": "severe"
+          },
+          {
+            "id": "knees_down",
+            "knee_action": "pulled_back_up"
+          },
+          {
+            "id": "flared_scapula",
+            "severity": "severe"
+          }
+        ],
+        "note": ""
+      }
+    ],
+    "label_status": "verified",
+    "note": "",
+    "_source_folder": ""
+  },
+  {
+    "clip_id": "16",
+    "video": "16.mp4",
+    "exercise": "pushup",
+    "scoreable": true,
+    "camera_view": "side",
+    "clothing_fit": "baggy",
+    "lifter_id": "",
+    "variant": "standard",
+    "true_reps": 0,
+    "form_band": 1,
+    "faults_present": [
+      "head_drops",
+      "knees_down",
+      "rests_on_floor"
+    ],
+    "clip_faults": [],
+    "reps": [
+      {
+        "rep_index": 1,
+        "start_t": 0.013,
+        "end_t": 3.344,
+        "form_band": 1,
+        "faults": [
+          {
+            "id": "knees_down",
+            "knee_action": "pulled_back_up"
+          },
+          {
+            "id": "rests_on_floor",
+            "severity": "mild"
+          },
+          {
+            "id": "head_drops"
+          }
+        ],
+        "note": ""
+      }
+    ],
+    "label_status": "verified",
+    "note": "",
+    "_source_folder": ""
+  },
+  {
+    "clip_id": "17",
+    "video": "17.mp4",
+    "exercise": "pushup",
+    "scoreable": true,
+    "camera_view": "side",
+    "clothing_fit": "normal",
+    "lifter_id": "",
+    "variant": "standard",
+    "true_reps": 0,
+    "form_band": 1,
+    "faults_present": [
+      "flared_scapula",
+      "head_drops",
+      "knees_down_start"
+    ],
+    "clip_faults": [],
+    "reps": [
+      {
+        "rep_index": 1,
+        "start_t": 0.0,
+        "end_t": 3.57,
+        "form_band": 1,
+        "faults": [
+          {
+            "id": "knees_down_start"
+          },
+          {
+            "id": "head_drops"
+          },
+          {
+            "id": "flared_scapula",
+            "severity": "severe"
+          }
+        ],
+        "note": ""
+      }
+    ],
+    "label_status": "verified",
+    "note": "",
+    "_source_folder": ""
+  },
+  {
+    "clip_id": "18",
+    "video": "18.mp4",
+    "exercise": "pushup",
+    "scoreable": true,
+    "camera_view": "side",
+    "clothing_fit": "baggy",
+    "lifter_id": "",
+    "variant": "standard",
+    "true_reps": 0,
+    "form_band": 1,
+    "faults_present": [
+      "flared_scapula",
+      "head_drops",
+      "knees_down",
+      "knees_down_start",
+      "rests_on_floor"
+    ],
+    "clip_faults": [],
+    "reps": [
+      {
+        "rep_index": 1,
+        "start_t": 0.0,
+        "end_t": 1.5,
+        "form_band": 1,
+        "faults": [
+          {
+            "id": "knees_down_start"
+          },
+          {
+            "id": "flared_scapula",
+            "severity": "severe"
+          },
+          {
+            "id": "head_drops"
+          },
+          {
+            "id": "rests_on_floor",
+            "severity": "severe"
+          },
+          {
+            "id": "knees_down",
+            "knee_action": "left_until_up"
+          }
+        ],
+        "note": ""
+      }
+    ],
+    "label_status": "verified",
+    "note": "",
+    "_source_folder": ""
+  },
+  {
+    "clip_id": "19",
+    "video": "19.mp4",
+    "exercise": "pushup",
+    "scoreable": true,
+    "camera_view": "side",
+    "clothing_fit": "baggy",
+    "lifter_id": "",
+    "variant": "standard",
+    "true_reps": 0,
+    "form_band": 1,
+    "faults_present": [
+      "head_drops",
+      "hip_sag",
+      "knees_down",
+      "rests_on_floor",
+      "worming"
+    ],
+    "clip_faults": [],
+    "reps": [
+      {
+        "rep_index": 1,
+        "start_t": 0.0,
+        "end_t": 4.206,
+        "form_band": 1,
+        "faults": [
+          {
+            "id": "rests_on_floor",
+            "severity": "mild"
+          },
+          {
+            "id": "worming",
+            "severity": "mild"
+          },
+          {
+            "id": "hip_sag",
+            "severity": "mild",
+            "line_onset": "under_load_only"
+          },
+          {
+            "id": "head_drops"
+          },
+          {
+            "id": "knees_down",
+            "knee_action": "pulled_back_up"
+          }
+        ],
+        "note": ""
+      }
+    ],
+    "label_status": "verified",
+    "note": "",
+    "_source_folder": ""
+  },
+  {
+    "clip_id": "2",
+    "video": "2.mp4",
+    "exercise": "pushup",
+    "scoreable": true,
+    "camera_view": "side",
+    "clothing_fit": "baggy",
+    "lifter_id": "",
+    "variant": "standard",
+    "true_reps": 0,
+    "form_band": 1,
+    "faults_present": [
+      "flared_scapula",
+      "head_drops",
+      "knees_down"
+    ],
+    "clip_faults": [],
+    "reps": [
+      {
+        "rep_index": 1,
+        "start_t": 0.0,
+        "end_t": 3.823,
+        "form_band": 1,
+        "faults": [
+          {
+            "id": "knees_down",
+            "knee_action": "left_until_up"
+          },
+          {
+            "id": "flared_scapula",
+            "severity": "mild"
+          },
+          {
+            "id": "head_drops"
+          }
+        ],
+        "note": ""
+      }
+    ],
+    "label_status": "verified",
+    "note": "",
+    "_source_folder": ""
+  },
+  {
+    "clip_id": "20",
+    "video": "20.mp4",
+    "exercise": "pushup",
+    "scoreable": true,
+    "camera_view": "side",
+    "clothing_fit": "normal",
+    "lifter_id": "",
+    "variant": "standard",
+    "true_reps": 0,
+    "form_band": 2,
+    "faults_present": [
+      "hip_sag",
+      "worming"
+    ],
+    "clip_faults": [],
+    "reps": [
+      {
+        "rep_index": 1,
+        "start_t": 0.0,
+        "end_t": 3.103,
+        "form_band": 2,
+        "faults": [
+          {
+            "id": "hip_sag",
+            "severity": "severe",
+            "line_onset": "under_load_only"
+          },
+          {
+            "id": "worming",
+            "severity": "severe"
+          }
+        ],
+        "note": ""
+      }
+    ],
+    "label_status": "verified",
+    "note": "",
+    "_source_folder": ""
+  },
+  {
+    "clip_id": "21",
+    "video": "21.mp4",
+    "exercise": "pushup",
+    "scoreable": true,
+    "camera_view": "side",
+    "clothing_fit": "normal",
+    "lifter_id": "",
+    "variant": "standard",
+    "true_reps": 0,
+    "form_band": 1,
+    "faults_present": [
+      "flared_scapula",
+      "knees_down",
+      "worming"
+    ],
+    "clip_faults": [],
+    "reps": [
+      {
+        "rep_index": 1,
+        "start_t": 0.0,
+        "end_t": 3.504,
+        "form_band": 1,
+        "faults": [
+          {
+            "id": "knees_down",
+            "knee_action": "left_until_up"
+          },
+          {
+            "id": "worming",
+            "severity": "mild"
+          },
+          {
+            "id": "flared_scapula",
+            "severity": "mild"
+          }
+        ],
+        "note": ""
+      }
+    ],
+    "label_status": "verified",
+    "note": "",
+    "_source_folder": ""
+  },
+  {
+    "clip_id": "22",
+    "video": "22.mp4",
+    "exercise": "pushup",
+    "scoreable": true,
+    "camera_view": "side",
+    "clothing_fit": "baggy",
+    "lifter_id": "",
+    "variant": "standard",
+    "true_reps": 0,
+    "form_band": 1,
+    "faults_present": [
+      "flared_scapula",
+      "knees_down_start",
+      "rests_on_floor"
+    ],
+    "clip_faults": [],
+    "reps": [
+      {
+        "rep_index": 1,
+        "start_t": 0.0,
+        "end_t": 8.342,
+        "form_band": 1,
+        "faults": [
+          {
+            "id": "knees_down_start"
+          },
+          {
+            "id": "flared_scapula",
+            "severity": "severe"
+          },
+          {
+            "id": "rests_on_floor",
+            "severity": "mild"
+          }
+        ],
+        "note": ""
+      }
+    ],
+    "label_status": "verified",
+    "note": "",
+    "_source_folder": ""
+  },
+  {
+    "clip_id": "23",
+    "video": "23.mp4",
+    "exercise": "pushup",
+    "scoreable": true,
+    "camera_view": "side",
+    "clothing_fit": "baggy",
+    "lifter_id": "",
+    "variant": "standard",
+    "true_reps": 0,
+    "form_band": 1,
+    "faults_present": [
+      "head_drops",
+      "knees_down",
+      "knees_down_start",
+      "rests_on_floor"
+    ],
+    "clip_faults": [],
+    "reps": [
+      {
+        "rep_index": 1,
+        "start_t": 0.0,
+        "end_t": 4.271,
+        "form_band": 1,
+        "faults": [
+          {
+            "id": "rests_on_floor",
+            "severity": "severe"
+          },
+          {
+            "id": "head_drops"
+          },
+          {
+            "id": "knees_down_start"
+          },
+          {
+            "id": "knees_down",
+            "knee_action": "pulled_back_up"
+          }
+        ],
+        "note": ""
+      }
+    ],
+    "label_status": "verified",
+    "note": "",
+    "_source_folder": ""
+  },
+  {
+    "clip_id": "3",
+    "video": "3.mp4",
+    "exercise": "pushup",
+    "scoreable": true,
+    "camera_view": "side",
+    "clothing_fit": "baggy",
+    "lifter_id": "",
+    "variant": "standard",
+    "true_reps": 0,
+    "form_band": 1,
+    "faults_present": [
+      "flared_scapula",
+      "knees_down",
+      "worming"
+    ],
+    "clip_faults": [],
+    "reps": [
+      {
+        "rep_index": 1,
+        "start_t": 0.0,
+        "end_t": 3.475,
+        "form_band": 1,
+        "faults": [
+          {
+            "id": "worming",
+            "severity": "severe"
+          },
+          {
+            "id": "knees_down",
+            "knee_action": "pulled_back_up"
+          },
+          {
+            "id": "flared_scapula",
+            "severity": "mild"
+          }
+        ],
+        "note": ""
+      }
+    ],
+    "label_status": "verified",
+    "note": "",
+    "_source_folder": ""
+  },
+  {
+    "clip_id": "4",
+    "video": "4.mp4",
+    "exercise": "pushup",
+    "scoreable": true,
+    "camera_view": "side",
+    "clothing_fit": "baggy",
+    "lifter_id": "",
+    "variant": "standard",
+    "true_reps": 0,
+    "form_band": 3,
+    "faults_present": [
+      "flared_scapula",
+      "head_drops"
+    ],
+    "clip_faults": [],
+    "reps": [
+      {
+        "rep_index": 1,
+        "start_t": 0.0,
+        "end_t": 2.402,
+        "form_band": 4,
+        "faults": [
+          {
+            "id": "flared_scapula",
+            "severity": "mild"
+          },
+          {
+            "id": "head_drops"
+          }
+        ],
+        "note": ""
+      }
+    ],
+    "label_status": "verified",
+    "note": "",
+    "_source_folder": ""
+  },
+  {
+    "clip_id": "5",
+    "video": "5.mp4",
+    "exercise": "pushup",
+    "scoreable": true,
+    "camera_view": "side",
+    "clothing_fit": "baggy",
+    "lifter_id": "",
+    "variant": "standard",
+    "true_reps": 0,
+    "form_band": 2,
+    "faults_present": [
+      "flared_scapula",
+      "head_drops",
+      "hip_sag",
+      "knees_down"
+    ],
+    "clip_faults": [],
+    "reps": [
+      {
+        "rep_index": 1,
+        "start_t": 0.0,
+        "end_t": 3.971,
+        "form_band": 2,
+        "faults": [
+          {
+            "id": "knees_down",
+            "knee_action": "pulled_back_up"
+          },
+          {
+            "id": "hip_sag",
+            "severity": "severe",
+            "line_onset": "under_load_only"
+          },
+          {
+            "id": "flared_scapula",
+            "severity": "mild"
+          },
+          {
+            "id": "head_drops"
+          }
+        ],
+        "note": ""
+      }
+    ],
+    "label_status": "verified",
+    "note": "",
+    "_source_folder": ""
+  },
+  {
+    "clip_id": "8",
+    "video": "8.mp4",
+    "exercise": "pushup",
+    "scoreable": true,
+    "camera_view": "side",
+    "clothing_fit": "baggy",
+    "lifter_id": "",
+    "variant": "standard",
+    "true_reps": 0,
+    "form_band": 1,
+    "faults_present": [
+      "flared_scapula",
+      "head_drops",
+      "rests_on_floor",
+      "too_fast"
+    ],
+    "clip_faults": [],
+    "reps": [
+      {
+        "rep_index": 1,
+        "start_t": 0.0,
+        "end_t": 2.903,
+        "form_band": 1,
+        "faults": [
+          {
+            "id": "rests_on_floor",
+            "severity": "severe"
+          },
+          {
+            "id": "too_fast"
+          },
+          {
+            "id": "head_drops"
+          },
+          {
+            "id": "flared_scapula",
+            "severity": "mild"
+          }
+        ],
+        "note": ""
+      }
+    ],
+    "label_status": "verified",
+    "note": "",
+    "_source_folder": ""
+  },
+  {
+    "clip_id": "9",
+    "video": "9.mp4",
+    "exercise": "pushup",
+    "scoreable": true,
+    "camera_view": "side",
+    "clothing_fit": "baggy",
+    "lifter_id": "",
+    "variant": "standard",
+    "true_reps": 0,
+    "form_band": 4,
+    "faults_present": [
+      "head_drops"
+    ],
+    "clip_faults": [],
+    "reps": [
+      {
+        "rep_index": 1,
+        "start_t": 0.0,
+        "end_t": 2.202,
+        "form_band": 4,
+        "faults": [
+          {
+            "id": "head_drops"
+          }
+        ],
+        "note": ""
+      }
+    ],
+    "label_status": "verified",
+    "note": "",
+    "_source_folder": ""
+  },
+  {
+    "clip_id": "Copy of push up 104",
+    "video": "Copy of push up 104.mp4",
+    "exercise": "pushup",
+    "scoreable": true,
+    "camera_view": "side",
+    "clothing_fit": "fitted",
+    "lifter_id": "",
+    "variant": "standard",
+    "true_reps": 0,
+    "form_band": 1,
+    "faults_present": [
+      "knees_down",
+      "rests_on_floor",
+      "worming"
+    ],
+    "clip_faults": [],
+    "reps": [
+      {
+        "rep_index": 1,
+        "start_t": 0.0,
+        "end_t": 9.215,
+        "form_band": 1,
+        "faults": [
+          {
+            "id": "rests_on_floor",
+            "severity": "severe"
+          },
+          {
+            "id": "knees_down",
+            "knee_action": "pulled_back_up"
+          },
+          {
+            "id": "worming",
+            "severity": "severe"
+          }
+        ],
+        "note": ""
+      }
+    ],
+    "label_status": "verified",
+    "note": "",
+    "_source_folder": ""
+  },
+  {
+    "clip_id": "Copy of push up 147",
+    "video": "Copy of push up 147.mp4",
+    "exercise": "pushup",
+    "scoreable": true,
+    "camera_view": "side",
+    "clothing_fit": "normal",
+    "lifter_id": "",
+    "variant": "standard",
+    "true_reps": 1,
+    "form_band": 5,
+    "faults_present": [],
+    "clip_faults": [],
+    "reps": [
+      {
+        "rep_index": 1,
+        "start_t": 0.0,
+        "end_t": 3.64,
+        "form_band": 5,
+        "faults": [],
+        "note": ""
+      }
+    ],
+    "label_status": "verified",
+    "note": "",
+    "_source_folder": ""
+  },
+  {
+    "clip_id": "Copy of push up 149",
+    "video": "Copy of push up 149.mp4",
+    "exercise": "pushup",
+    "scoreable": true,
+    "camera_view": "side",
+    "clothing_fit": "baggy",
+    "lifter_id": "",
+    "variant": "standard",
+    "true_reps": 0,
+    "form_band": 1,
+    "faults_present": [
+      "elbows_too_tucked",
+      "flared_scapula",
+      "knees_down",
+      "rests_on_floor",
+      "worming"
+    ],
+    "clip_faults": [],
+    "reps": [
+      {
+        "rep_index": 1,
+        "start_t": 0.0,
+        "end_t": 12.96,
+        "form_band": 1,
+        "faults": [
+          {
+            "id": "flared_scapula",
+            "severity": "severe"
+          },
+          {
+            "id": "elbows_too_tucked"
+          },
+          {
+            "id": "rests_on_floor",
+            "severity": "severe"
+          },
+          {
+            "id": "worming",
+            "severity": "severe"
+          },
+          {
+            "id": "knees_down",
+            "knee_action": "pulled_back_up"
+          }
+        ],
+        "note": ""
+      }
+    ],
+    "label_status": "verified",
+    "note": "",
+    "_source_folder": ""
+  },
+  {
+    "clip_id": "Copy of push up 150",
+    "video": "Copy of push up 150.mp4",
+    "exercise": "pushup",
+    "scoreable": true,
+    "camera_view": "side",
+    "clothing_fit": "fitted",
+    "lifter_id": "",
+    "variant": "standard",
+    "true_reps": 0,
+    "form_band": 2,
+    "faults_present": [
+      "hip_sag"
+    ],
+    "clip_faults": [],
+    "reps": [
+      {
+        "rep_index": 1,
+        "start_t": 0.0,
+        "end_t": 2.52,
+        "form_band": 2,
+        "faults": [
+          {
+            "id": "hip_sag",
+            "severity": "severe",
+            "line_onset": "under_load_only"
+          }
+        ],
+        "note": ""
+      }
+    ],
+    "label_status": "verified",
+    "note": "",
+    "_source_folder": ""
+  },
+  {
+    "clip_id": "Copy of push up 155",
+    "video": "Copy of push up 155.mp4",
+    "exercise": "pushup",
+    "scoreable": true,
+    "camera_view": "side",
+    "clothing_fit": "fitted",
+    "lifter_id": "",
+    "variant": "standard",
+    "true_reps": 0,
+    "form_band": 1,
+    "faults_present": [
+      "head_drops",
+      "hip_pike"
+    ],
+    "clip_faults": [],
+    "reps": [
+      {
+        "rep_index": 1,
+        "start_t": 0.0,
+        "end_t": 2.4,
+        "form_band": 1,
+        "faults": [
+          {
+            "id": "hip_pike",
+            "severity": "severe",
+            "line_onset": "from_start"
+          },
+          {
+            "id": "head_drops"
+          }
+        ],
+        "note": ""
+      }
+    ],
+    "label_status": "verified",
+    "note": "",
+    "_source_folder": ""
+  },
+  {
+    "clip_id": "Copy of push up 164",
+    "video": "Copy of push up 164.mp4",
+    "exercise": "pushup",
+    "scoreable": true,
+    "camera_view": "side",
+    "clothing_fit": "normal",
+    "lifter_id": "",
+    "variant": "standard",
+    "true_reps": 1,
+    "form_band": 5,
+    "faults_present": [],
+    "clip_faults": [],
+    "reps": [
+      {
+        "rep_index": 1,
+        "start_t": 0.0,
+        "end_t": 3.104,
+        "form_band": 5,
+        "faults": [],
+        "note": ""
+      }
+    ],
+    "label_status": "verified",
+    "note": "",
+    "_source_folder": ""
+  },
+  {
+    "clip_id": "Copy of push up 42",
+    "video": "Copy of push up 42.mp4",
+    "exercise": "pushup",
+    "scoreable": true,
+    "camera_view": "side",
+    "clothing_fit": "normal",
+    "lifter_id": "",
+    "variant": "standard",
+    "true_reps": 0,
+    "form_band": 2,
+    "faults_present": [
+      "elbows_too_tucked",
+      "rests_on_floor"
+    ],
+    "clip_faults": [],
+    "reps": [
+      {
+        "rep_index": 1,
+        "start_t": 0.0,
+        "end_t": 2.982,
+        "form_band": 2,
+        "faults": [
+          {
+            "id": "elbows_too_tucked"
+          },
+          {
+            "id": "rests_on_floor",
+            "severity": "severe"
+          }
+        ],
+        "note": ""
+      }
+    ],
+    "label_status": "verified",
+    "note": "",
+    "_source_folder": ""
+  },
+  {
+    "clip_id": "Copy of push up 55",
+    "video": "Copy of push up 55.mp4",
+    "exercise": "pushup",
+    "scoreable": true,
+    "camera_view": "side",
+    "clothing_fit": "fitted",
+    "lifter_id": "",
+    "variant": "standard",
+    "true_reps": 0,
+    "form_band": 2,
+    "faults_present": [
+      "flared_scapula",
+      "rests_on_floor"
+    ],
+    "clip_faults": [],
+    "reps": [
+      {
+        "rep_index": 1,
+        "start_t": 0.0,
+        "end_t": 3.078,
+        "form_band": 2,
+        "faults": [
+          {
+            "id": "flared_scapula",
+            "severity": "severe"
+          },
+          {
+            "id": "rests_on_floor",
+            "severity": "mild"
+          }
+        ],
+        "note": ""
+      }
+    ],
+    "label_status": "verified",
+    "note": "",
+    "_source_folder": ""
+  },
+  {
+    "clip_id": "Copy of push up 57",
+    "video": "Copy of push up 57.mp4",
+    "exercise": "pushup",
+    "scoreable": true,
+    "camera_view": "side",
+    "clothing_fit": "normal",
+    "lifter_id": "",
+    "variant": "standard",
+    "true_reps": 0,
+    "form_band": 1,
+    "faults_present": [
+      "flared_scapula",
+      "head_drops",
+      "hip_pike",
+      "partial_rom_top"
+    ],
+    "clip_faults": [],
+    "reps": [
+      {
+        "rep_index": 1,
+        "start_t": 0.0,
+        "end_t": 1.5,
+        "form_band": 1,
+        "faults": [
+          {
+            "id": "hip_pike",
+            "severity": "mild",
+            "line_onset": "from_start"
+          },
+          {
+            "id": "flared_scapula",
+            "severity": "mild"
+          },
+          {
+            "id": "head_drops"
+          },
+          {
+            "id": "partial_rom_top",
+            "severity": "severe"
+          }
+        ],
+        "note": ""
+      }
+    ],
+    "label_status": "verified",
+    "note": "",
+    "_source_folder": ""
+  },
+  {
+    "clip_id": "Copy of push up 81",
+    "video": "Copy of push up 81.mp4",
+    "exercise": "pushup",
+    "scoreable": true,
+    "camera_view": "side",
+    "clothing_fit": "normal",
+    "lifter_id": "",
+    "variant": "standard",
+    "true_reps": 0,
+    "form_band": 1,
+    "faults_present": [
+      "hip_pike",
+      "hip_sag",
+      "rests_on_floor"
+    ],
+    "clip_faults": [],
+    "reps": [
+      {
+        "rep_index": 1,
+        "start_t": 0.0,
+        "end_t": 3.538,
+        "form_band": 1,
+        "faults": [
+          {
+            "id": "rests_on_floor",
+            "severity": "mild"
+          },
+          {
+            "id": "hip_sag",
+            "severity": "mild",
+            "line_onset": "under_load_only"
+          },
+          {
+            "id": "hip_pike",
+            "severity": "mild",
+            "line_onset": "from_start"
+          }
+        ],
+        "note": ""
+      }
+    ],
+    "label_status": "verified",
+    "note": "",
+    "_source_folder": ""
+  }
+]

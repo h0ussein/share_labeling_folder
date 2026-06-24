@@ -1,0 +1,6 @@
+fastapi
+uvicorn[standard]
+jinja2
+# optional — only needed to run pretag_reps.py (auto rep boundaries):
+# mediapipe
+# opencv-python
